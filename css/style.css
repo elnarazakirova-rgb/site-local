@@ -1,0 +1,252 @@
+/* Общие настройки сайта */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f3f6fa;
+  color: #222;
+}
+
+/* Основная область страницы */
+main {
+  width: 90%;
+  max-width: 1200px;
+  margin: 25px auto;
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+/* Шапка сайта */
+header {
+  background-color: #1e3a5f;
+  color: white;
+  padding: 20px;
+}
+
+/* Блок логотипа */
+.logo-block {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+/* Логотип */
+.logo {
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  background-color: white;
+  border-radius: 8px;
+}
+
+/* Название магазина */
+.logo-block h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+/* Главное меню */
+.main-menu {
+  margin-top: 20px;
+}
+
+/* Ссылки меню */
+.main-menu a {
+  display: inline-block;
+  margin: 5px 8px 5px 0;
+  padding: 12px 18px;
+  background-color: #2f80ed;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+/* Наведение на меню */
+.main-menu a:hover {
+  background-color: #1459a8;
+}
+
+/* Заголовки */
+h2 {
+  color: #1e3a5f;
+  border-bottom: 2px solid #2f80ed;
+  padding-bottom: 6px;
+}
+
+h3 {
+  color: #2f4f6f;
+}
+
+/* Абзацы */
+p {
+  line-height: 1.6;
+}
+
+/* Главная страница: карточки разделов */
+.section-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+/* Карточка раздела */
+.section-card {
+  width: 220px;
+  background-color: #f8fbff;
+  border: 1px solid #d7e2ef;
+  border-radius: 10px;
+  padding: 15px;
+  text-align: center;
+}
+
+/* Изображение в карточке */
+.section-card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+/* Таблицы */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+  background-color: white;
+}
+
+/* Ячейки таблиц */
+th,
+td {
+  border: 1px solid #b8c7d9;
+  padding: 10px;
+  text-align: left;
+  vertical-align: middle;
+}
+
+/* Заголовки таблиц */
+th {
+  background-color: #1e3a5f;
+  color: white;
+}
+
+/* Четные строки таблиц */
+tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+/* Изображения товаров в каталоге */
+.product-img {
+  width: 120px;
+  height: 90px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* Ссылки внутри таблиц */
+table a {
+  color: #0b63ce;
+  font-weight: bold;
+}
+
+/* Страница товара */
+.product-detail {
+  display: flex;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+/* Фото товара */
+.product-photo {
+  width: 40%;
+}
+
+/* Информация о товаре */
+.product-info {
+  width: 60%;
+}
+
+/* Большое изображение товара */
+.big-product-img {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+}
+
+/* Цена */
+.price {
+  font-size: 24px;
+  font-weight: bold;
+  color: #1e7e34;
+}
+
+/* Кнопочные ссылки */
+.back-link a,
+.product-photo a {
+  display: inline-block;
+  padding: 10px 15px;
+  background-color: #2f80ed;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.back-link a:hover,
+.product-photo a:hover {
+  background-color: #1459a8;
+}
+
+/* Списки */
+ul,
+ol {
+  line-height: 1.8;
+}
+
+/* Форма обратной связи */
+form {
+  max-width: 500px;
+  background-color: #f8fbff;
+  padding: 20px;
+  border: 1px solid #d7e2ef;
+  border-radius: 10px;
+}
+
+/* Поля формы */
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #b8c7d9;
+  border-radius: 6px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+/* Кнопки формы */
+button {
+  padding: 10px 18px;
+  border: none;
+  background-color: #2f80ed;
+  color: white;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Наведение на кнопки */
+button:hover {
+  background-color: #1459a8;
+}
+
+/* Подвал сайта */
+footer {
+  background-color: #1e3a5f;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}

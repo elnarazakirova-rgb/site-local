@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Контакты — TechStore</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Шапка сайта -->
+    <header>
+      <div class="logo-block">
+        <img src="img/logo.png" alt="Логотип TechStore" class="logo" />
+        <h1>TechStore</h1>
+      </div>
+
+      <!-- Главное меню сайта -->
+      <nav class="main-menu">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="product.html">Товар</a>
+        <a href="about.html">О фирме</a>
+        <a href="delivery.html">Доставка</a>
+        <a href="contacts.html">Контакты</a>
+      </nav>
+    </header>
+
+    <!-- Основная часть страницы -->
+    <main>
+      <!-- Контактная информация -->
+      <section class="contacts-info">
+        <h2>Контакты</h2>
+
+        <p>
+          Вы можете связаться с магазином TechStore по телефону, электронной
+          почте или посетить наш офис продаж.
+        </p>
+
+        <ul>
+          <li><strong>Адрес:</strong> г. Москва, ул. Компьютерная, д. 15</li>
+          <li><strong>Телефон:</strong> +7 (900) 123-45-67</li>
+          <li><strong>Email:</strong> info@techstore.ru</li>
+          <li><strong>Режим работы:</strong> ежедневно с 9:00 до 20:00</li>
+        </ul>
+      </section>
+
+      <!-- Таблица контактов отделов -->
+      <section class="contacts-table-section">
+        <h2>Контакты отделов</h2>
+
+        <table class="contacts-table">
+          <tr>
+            <th>Отдел</th>
+            <th>Телефон</th>
+            <th>Email</th>
+          </tr>
+
+          <tr>
+            <td>Отдел продаж</td>
+            <td>+7 (900) 123-45-67</td>
+            <td>sales@techstore.ru</td>
+          </tr>
+
+          <tr>
+            <td>Сервисный отдел</td>
+            <td>+7 (900) 555-10-20</td>
+            <td>service@techstore.ru</td>
+          </tr>
+
+          <tr>
+            <td>Отдел доставки</td>
+            <td>+7 (900) 777-30-40</td>
+            <td>delivery@techstore.ru</td>
+          </tr>
+        </table>
+      </section>
+
+      <!-- Форма обратной связи -->
+      <section class="feedback-form">
+        <h2>Форма обратной связи</h2>
+
+        <form action="#" method="post">
+          <p>
+            <label for="name">Ваше имя:</label><br />
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Введите имя"
+            />
+          </p>
+
+          <p>
+            <label for="email">Ваш email:</label><br />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="Введите email"
+            />
+          </p>
+
+          <p>
+            <label for="message">Сообщение:</label><br />
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="Введите сообщение"
+            ></textarea>
+          </p>
+
+          <p>
+            <button type="submit">Отправить</button>
+            <button type="reset">Очистить</button>
+          </p>
+        </form>
+      </section>
+    </main>
+
+    <!-- Подвал сайта -->
+    <footer>
+      <p>&copy; 2026 TechStore — компьютерный магазин</p>
+    </footer>
+  </body>
+</html>
